@@ -1,0 +1,27 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ToDo List</title>
+    <link rel="stylesheet" href="{% static 'todo/base.css' %}">
+<body>
+
+    <h1>My ToDo List</h1>
+    <a href="{% url 'add_task' %}" class="add-task">➕ Add Task</a>
+
+    {% for task in tasks %}
+        <div class="task-card">
+            <div class="task-title">{{ task.title }}</div>
+            <div class="task-comment">{{ task.comment }}</div>
+            <div class="task-date">Created at: {{ task.created_at }}</div>
+
+            <div class="task-actions">
+                <a href="{% url 'delete_task' task.id %}" class="delete">Delete</a>
+                <a href="{% url 'edit_task' task.id %}" class="edit">Edit</a>
+            </div>
+        </div>
+    {% endfor %}
+
+</body>
+</html>

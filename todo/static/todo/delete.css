@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fff5f5;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #d9534f;
+    margin-bottom: 20px;
+}
+
+.delete-warning {
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    color: #d9534f;
+    margin-bottom: 20px;
+}
+
+form {
+    max-width: 400px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #f5c6cb;
+    box-shadow: 0 4px 8px rgba(217, 83, 79, 0.2);
+    text-align: center;
+}
+
+form p {
+    margin-bottom: 20px;
+    font-size: 15px;
+    color: #333;
+}
+
+/* Tugmalar */
+form button {
+    background: #d9534f;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #c9302c;
+}
+
+form a {
+    text-decoration: none;
+    color: #555;
+    border: 1px solid #ccc;
+    padding: 9px 15px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+form a:hover {
+    background: #f1f1f1;
+}

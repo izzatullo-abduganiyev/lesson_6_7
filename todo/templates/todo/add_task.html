@@ -1,0 +1,21 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Task</title>
+    <link rel="stylesheet" href="{% static 'todo/add.css' %}">
+</head>
+<body>
+    <div class="add-task-container">
+        <h2>➕ Add New Task</h2>
+        <form method="post">
+            {% csrf_token %}
+            <input type="text" name="title" placeholder="Enter task title..." required>
+            <textarea name="comment" placeholder="Enter task comment..." rows="5"></textarea>
+            <button type="submit">Save Task</button>
+        </form>
+        <a href="{% url 'base' %}" class="back-link">⬅ Back to Tasks</a>
+    </div>
+</body>
+</html>
