@@ -8,14 +8,14 @@
 </head>
 <body>
     <div class="add-task-container">
-        <h2>➕ Add New Task</h2>
+        <h2>Add New Task</h2>
         <form method="post">
             {% csrf_token %}
             <input type="text" name="title" placeholder="Enter task title..." required>
             <textarea name="comment" placeholder="Enter task comment..." rows="5"></textarea>
             <button type="submit">Save Task</button>
         </form>
-        <a href="{% url 'base' %}" class="back-link">⬅ Back to Tasks</a>
+        <a href="{% url 'base' %}" class="back-link">Back to Tasks</a>
     </div>
 </body>
 </html>
